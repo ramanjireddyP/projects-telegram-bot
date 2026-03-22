@@ -15,13 +15,13 @@ from telegram.ext import (
     filters,
     ContextTypes
 )
-TOKEN = "8720765734:AAFdYDCXas9WCQxqF4S69GE8_zF8wUl885o"
-ADMIN_ID = 8322105635
+TOKEN = ""
+ADMIN_ID = 
 
 ROOT_FOLDER = "C:/Users/Ram/Desktop/bot/files"
 USER_FOLDER = "C:/Users/Ram/Desktop/bot/users"
 
-OPENROUTER_API_KEY = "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"
+OPENROUTER_API_KEY = ""
 CHATBOT_MODEL = "openai/gpt-4o-mini"
 
 USERS_FILE = "users.csv"
